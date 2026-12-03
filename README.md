@@ -14,7 +14,7 @@ The [`skills` CLI](https://github.com/vercel-labs/skills) asks which skills and 
 
 | Skill | What it does |
 | --- | --- |
-| [`ship-pr`](skills/ship-pr/SKILL.md) | Takes a finished branch through deslop and a thermo-nuclear code quality review, opens the PR, then fixes or answers review comments until none are actionable. It never merges. |
+| [`ship-pr`](skills/ship-pr/SKILL.md) | Takes a finished branch through deslop and a thermo-nuclear code quality review, opens the PR, then fixes or answers review comments for two review rounds unless you set another number. It merges only when you have already told it to. |
 | [`deslop`](skills/deslop/SKILL.md) | Removes AI-generated slop from the branch diff. From Cursor, unchanged. |
 | [`thermo-nuclear-code-quality-review`](skills/thermo-nuclear-code-quality-review/SKILL.md) | A strict maintainability review of the branch diff. From Cursor, with one change. |
 
